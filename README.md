@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Adewolebolanle6
-- 👀 I’m interested in Testnet. I am an early tester 
-- 🌱 I’m currently learning Initia app
-- 💞️ I’m looking to collaborate on testing projects for better use
+- 👀 I’m interested in AI Automation Workflow  
+- 🌱 I’m currently upgrading my skills on Monday.com, N8n, Airtable, make.com.....
+- 💞️ I’m looking to looking companies that need my skills in Automating their team workflow
 - 📫 Reach on linkedin.com/in/adewolebolanle6
 
 <!---
